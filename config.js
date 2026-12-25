@@ -1,0 +1,6 @@
+window.APP_CONFIG = {
+  API_URL: "ISI_URL_WEB_APP_APPS_SCRIPT",
+  APP_NAME: "SIS-DAYA SUSILA",
+  VERSION: "2.1.0",
+  DEMO_MODE: true
+};
